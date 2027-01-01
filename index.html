@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Free online text tools: count words and characters, change case, clean text, remove duplicate lines and estimate reading time. Private, fast and easy to use.">
+<meta name="theme-color" content="#101827">
+<link rel="canonical" href="https://text-genius.pages.dev/">
+<link rel="alternate" hreflang="en" href="https://text-genius.pages.dev/">
+<link rel="alternate" hreflang="pt" href="https://text-genius.pages.dev/">
+<link rel="alternate" hreflang="es" href="https://text-genius.pages.dev/">
+<link rel="alternate" hreflang="x-default" href="https://text-genius.pages.dev/">
+<link rel="stylesheet" href="styles.css">
+<title>TextGenius - Free Online Text Tools</title>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"TextGenius","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free browser-based tools to count, convert and clean text."}
+</script>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="./" aria-label="TextGenius home"><span class="brand-mark">T</span>Text<span>Genius</span></a><nav><a href="#tools" data-i18n="navTools">Tools</a><a href="#how" data-i18n="navHow">How it works</a></nav><label class="language"><span class="sr-only">Language</span><select id="language"><option value="en">English</option><option value="pt">Português</option><option value="es">Español</option></select></label></header>
+<main>
+<section class="hero"><div class="eyebrow" data-i18n="eyebrow">FREE ONLINE TEXT UTILITIES</div><h1 data-i18n="headline">Make every word <span>work smarter.</span></h1><p data-i18n="intro">Count, convert and clean your text in seconds. No account, no uploads, no fuss.</p><a class="primary-link" href="#workspace" data-i18n="start">Start editing ↓</a><div class="trust"><span>✓ <span data-i18n="private">Your text stays in your browser</span></span><span>✓ <span data-i18n="free">Free to use</span></span><span>✓ <span data-i18n="instant">Instant results</span></span></div></section>
+<div class="ad-slot" aria-label="Advertisement"><span data-i18n="ad">Advertisement</span></div>
+<section id="workspace" class="workspace"><div class="section-heading"><div><div class="eyebrow" data-i18n="workspaceTag">YOUR WORKSPACE</div><h2 data-i18n="editorTitle">Text editor</h2></div><button class="ghost" id="clearBtn" data-i18n="clear">Clear text</button></div>
+<textarea id="sourceText" spellcheck="true" data-i18n-placeholder="placeholder" placeholder="Type or paste your text here..."></textarea>
+<div class="stats"><div><strong id="wordCount">0</strong><span data-i18n="words">Words</span></div><div><strong id="charCount">0</strong><span data-i18n="characters">Characters</span></div><div><strong id="charNoSpaces">0</strong><span data-i18n="noSpaces">Characters (no spaces)</span></div><div><strong id="sentenceCount">0</strong><span data-i18n="sentences">Sentences</span></div><div><strong id="paragraphCount">0</strong><span data-i18n="paragraphs">Paragraphs</span></div><div><strong id="readTime">0 min</strong><span data-i18n="readingTime">Reading time</span></div></div>
+<div class="tool-grid" id="tools"><article class="tool-card"><div class="tool-icon">Aa</div><h3 data-i18n="caseTitle">Change text case</h3><p data-i18n="caseDesc">Convert your text to a different letter case.</p><div class="button-row"><button data-action="upper">UPPERCASE</button><button data-action="lower">lowercase</button><button data-action="title" data-i18n="titleCase">Title Case</button><button data-action="sentence" data-i18n="sentenceCase">Sentence case</button></div></article>
+<article class="tool-card"><div class="tool-icon">清</div><h3 data-i18n="cleanTitle">Clean and format</h3><p data-i18n="cleanDesc">Remove extra spaces and tidy up lines.</p><div class="button-row"><button data-action="spaces" data-i18n="trimSpaces">Fix extra spaces</button><button data-action="lines" data-i18n="trimLines">Trim line spaces</button><button data-action="duplicates" data-i18n="duplicates">Remove duplicate lines</button></div></article>
+<article class="tool-card"><div class="tool-icon">⇧</div><h3 data-i18n="exportTitle">Copy or download</h3><p data-i18n="exportDesc">Take your finished text with you.</p><div class="button-row"><button class="accent" id="copyBtn" data-i18n="copy">Copy text</button><button id="downloadBtn" data-i18n="download">Download .txt</button></div><span class="status" id="status" role="status" aria-live="polite"></span></article></div>
+</section>
+<section id="how" class="how"><div class="eyebrow" data-i18n="whyTag">SIMPLE BY DESIGN</div><h2 data-i18n="whyTitle">Useful tools. No unnecessary steps.</h2><div class="feature-grid"><div><b>01</b><h3 data-i18n="featureOne">Paste your text</h3><p data-i18n="featureOneDesc">Type directly or paste content into the editor.</p></div><div><b>02</b><h3 data-i18n="featureTwo">Choose a tool</h3><p data-i18n="featureTwoDesc">Counts update automatically. Formatting tools run when you click.</p></div><div><b>03</b><h3 data-i18n="featureThree">Keep your result</h3><p data-i18n="featureThreeDesc">Copy it or download a plain text file.</p></div></div><p class="privacy-note" data-i18n="privacyNote">Privacy first: text processing happens locally in your browser. Your text is not sent to our server.</p></section>
+<div class="ad-slot" aria-label="Advertisement"><span data-i18n="ad">Advertisement</span></div>
+<section class="faq"><h2 data-i18n="faqTitle">Frequently asked questions</h2><details><summary data-i18n="faq1q">Is TextGenius free?</summary><p data-i18n="faq1a">Yes. All tools on this page are free to use.</p></details><details><summary data-i18n="faq2q">Is my text uploaded?</summary><p data-i18n="faq2a">No. Text processing runs in your browser. The text you enter is not uploaded to our server.</p></details><details><summary data-i18n="faq3q">How is reading time calculated?</summary><p data-i18n="faq3a">We estimate reading time using 200 words per minute. Actual reading speed varies.</p></details></section>
+</main>
+<footer><a class="brand" href="./"><span class="brand-mark">T</span>Text<span>Genius</span></a><p data-i18n="footerLine">Free tools for clearer, smarter text.</p><div><a href="privacy.html" data-i18n="privacy">Privacy Policy</a><a href="terms.html" data-i18n="terms">Terms</a><a href="mailto:albetinho2006@gmail.com">Contact</a></div><small>© <span id="year"></span> TextGenius</small></footer>
+<script src="app.js" defer></script>
+</body></html>
