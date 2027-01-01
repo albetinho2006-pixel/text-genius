@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://text-genius.pages.dev/sitemap.xml
